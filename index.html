@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Pro | Mamadou Bakary Coulibaly</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+  <!-- Navbar responsive -->
+  <nav class="fixed w-full bg-indigo-900 text-white shadow-lg z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold">Mamadou Bakary Coulibaly</a>
+
+      <!-- Menu desktop -->
+      <ul class="hidden md:flex space-x-8">
+        <li><a href="#about" class="hover:text-indigo-300">À propos</a></li>
+        <li><a href="#projects" class="hover:text-indigo-300">Projets</a></li>
+        <li><a href="#contact" class="hover:text-indigo-300">Contact</a></li>
+      </ul>
+
+      <!-- Bouton menu mobile -->
+      <button id="menu-btn" class="md:hidden text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Menu mobile -->
+    <ul id="menu" class="hidden flex-col bg-indigo-800 text-white px-6 py-4 space-y-4 md:hidden">
+      <li><a href="#about" class="hover:text-indigo-300">À propos</a></li>
+      <li><a href="#projects" class="hover:text-indigo-300">Projets</a></li>
+      <li><a href="#contact" class="hover:text-indigo-300">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="relative h-screen flex items-center justify-center bg-gradient-to-r from-indigo-900 to-purple-800 text-center text-white">
+    <div class="px-6 z-10 animate-fadeIn">
+      <h1 class="text-5xl md:text-7xl font-bold mb-4">Développeur Full-Stack</h1>
+      <p class="text-xl mb-8">Créateur de solutions web performantes</p>
+      <a href="#projects"  class="px-6 py-3 bg-indigo-600 rounded-lg shadow-lg hover:bg-indigo-500 transition">Voir mes projets</a>
+    </div>
+    <div id="particles-js" class="absolute inset-0"></div>
+  </header>
+
+  <!-- Section À propos -->
+  <section id="about" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">À propos de moi</h2>
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <img src="images/Profil.jpg" alt="Mamadou Bakary Coulibaly - Full-Stack Developer" class="w-full md:w-1/3 rounded-xl shadow-xl hover:scale-105 transition-transform">
+        <div class="md:w-2/3 animate-fadeInUp">
+          <p class="text-lg mb-6">
+            Salut ! Je suis Mamadou Bakary Coulibaly, un développeur full-stack passionné par la création de solutions web innovantes et performantes. 
+            Depuis plus de 2 ans, je me consacre à l'apprentissage et à la maîtrise des technologies numériques, en mettant l'accent sur 
+            <strong class="text-indigo-600">HTML, CSS, JavaScript et PHP</strong>.
+          </p>
+          <p class="text-lg mb-6">
+            Mon parcours m'a permis de travailler sur divers projets, allant de la conception de sites web responsives à la création d'applications web dynamiques. 
+            J'aime relever des défis techniques et trouver des solutions créatives pour améliorer l'expérience utilisateur.
+          </p>
+          <p class="text-lg mb-6">
+            Je crois fermement que la technologie doit être accessible à tous, et je m'efforce de créer des applications qui répondent aux besoins des utilisateurs tout en étant esthétiques et fonctionnelles. 
+            Mon objectif est de continuer à apprendre et à évoluer dans ce domaine en constante évolution, tout en contribuant à des projets qui ont un impact positif.
+          </p>
+          <p class="text-lg mb-6">
+            N'hésitez pas à me contacter si vous souhaitez discuter de projets, de collaborations ou simplement échanger des idées. 
+            Je suis toujours ouvert à de nouvelles opportunités et à des défis passionnants !
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills (creative) -->
+  <section id="skills" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Mes Compétences</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- HTML -->
+        <div class="skill-card bg-white p-6 rounded-2xl shadow-lg text-center">
+          <i class="fab fa-html5 text-5xl text-orange-500 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2">HTML</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+            <div class="h-3 glow-bar bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 w-[90%]"></div>
+          </div>
+          <p class="mt-2 text-sm font-semibold text-gray-600">90%</p>
+        </div>
+        <!-- CSS -->
+        <div class="skill-card bg-white p-6 rounded-2xl shadow-lg text-center">
+          <i class="fab fa-css3-alt text-5xl text-blue-500 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2">CSS</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+            <div class="h-3 glow-bar bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 w-[85%]"></div>
+          </div>
+          <p class="mt-2 text-sm font-semibold text-gray-600">85%</p>
+        </div>
+        <!-- JavaScript -->
+        <div class="skill-card bg-white p-6 rounded-2xl shadow-lg text-center">
+          <i class="fab fa-js text-5xl text-yellow-400 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2">JavaScript</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+            <div class="h-3 glow-bar bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 w-[80%]"></div>
+          </div>
+          <p class="mt-2 text-sm font-semibold text-gray-600">80%</p>
+        </div>
+        <!-- PHP -->
+        <div class="skill-card bg-white p-6 rounded-2xl shadow-lg text-center">
+          <i class="fab fa-php text-5xl text-indigo-500 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2">PHP</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+            <div class="h-3 glow-bar bg-gradient-to-r from-indigo-400 via-blue-500 to-purple-500 w-[75%]"></div>
+          </div>
+          <p class="mt-2 text-sm font-semibold text-gray-600">75%</p>
+        </div>
+        <!-- Java -->
+        <div class="skill-card bg-white p-6 rounded-2xl shadow-lg text-center">
+          <i class="fab fa-java text-5xl text-red-500 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2">Java</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+            <div class="h-3 glow-bar bg-gradient-to-r from-red-400 via-pink-500 to-orange-500 w-[70%]"></div>
+          </div>
+          <p class="mt-2 text-sm font-semibold text-gray-600">70%</p>
+        </div>
+        <!-- Git/GitHub -->
+        <div class="skill-card bg-white p-6 rounded-2xl shadow-lg text-center">
+          <i class="fab fa-github text-5xl text-gray-800 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2">Git & GitHub</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+            <div class="h-3 glow-bar bg-gradient-to-r from-gray-500 via-black to-gray-800 w-[85%]"></div>
+          </div>
+          <p class="mt-2 text-sm font-semibold text-gray-600">85%</p>
+        </div>
+        <!-- SQL -->
+        <div class="skill-card bg-white p-6 rounded-2xl shadow-lg text-center">
+          <i class="fas fa-database text-5xl text-green-500 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2">SQL</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+            <div class="h-3 glow-bar bg-gradient-to-r from-green-400 via-emerald-500 to-teal-500 w-[80%]"></div>
+          </div>
+          <p class="mt-2 text-sm font-semibold text-gray-600">80%</p>
+        </div>
+         <!-- Canvas -->
+        <div class="skill-card bg-white p-6 rounded-2xl shadow-lg text-center">
+          <i class="fa-solid fa-pen text-5xl text-blue-500 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-2">Canvas</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+            <div class="h-3 glow-bar bg-gradient-to-r from-blue-500 via-black to-purple-800 w-[70%]"></div>
+          </div>
+          <p class="mt-2 text-sm font-semibold text-gray-600">70%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-gray-80">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Mes Projets</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="project-card animate-fadeInUp">
+          <img src="images/Projet 1.png" alt="E-commerce Project" class="project-image h-48 w-full object-cover rounded-lg transition-transform transform hover:scale-105">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Application E-commerce</h3>
+            <p class="mb-4">Plateforme de vente en ligne avec HTML, CSS, JavaScript et PHP.</p>
+            <a href="#" class="btn-secondary">Détails</a>
+          </div>
+        </div>
+        <div class="project-card animate-fadeInUp delay-200">
+          <img src="images/Projet 2.png" alt="Restaurant API REST Project" class="project-image h-48 w-full object-cover rounded-lg transition-transform transform hover:scale-105">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Application Restaurant</h3>
+            <p class="mb-4">Plateforme de réservation et commande en ligne avec HTML, CSS, JavaScript et PHP.</p>
+            <a href="#" class="btn-secondary">Détails</a>
+          </div>
+        </div>
+        <div class="project-card animate-fadeInUp delay-200">
+          <img src="images/Projet 3.png" alt="Online Learning API REST Project" class="project-image h-48 w-full object-cover rounded-lg transition-transform transform hover:scale-105">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Application Formation en ligne</h3>
+            <p class="mb-4">Plateforme d'apprendre les langages comme HTML, CSS, JS, PHP... en ligne avec HTML, CSS, JavaScript et PHP.</p>
+            <a href="#" class="btn-secondary">Détails</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-indigo-900 text-white">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-12">Contactez-moi</h2>
+      <form action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST" class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow-xl text-gray-900">
+        <input type="text" name="nom" placeholder="Nom" class="w-full mb-4 p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+        <input type="email" name="email" placeholder="Email" class="w-full mb-4 p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+        <textarea name="message" placeholder="Message" class="w-full mb-4 p-3 border rounded-lg h-32 focus:outline-none focus:ring-2 focus:ring-indigo-500" required></textarea>
+        <button type="submit" class="w-full py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Envoyer</button>
+      </form>
+
+
+      <div class="flex justify-center space-x-6 mt-12">
+        <a href="https://github.com/mamadou6455/portfolio.mamadou" class="social-icon" aria-label="GitHub"><i class="fab fa-github text-2xl"></i></a>
+        <a href="https://www.linkedin.com/in/mamadou-b-coulibaly-2807b8376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin text-2xl"></i></a>
+        <a href="mailto:mamadoucoulibaly6455@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope text-2xl"></i></a>
+        <a href="https://wa.me/22364557119?text=Bonjour%20je%20voudrais%20une%20information%20sur%20vos%20services">
+          <i class="fab fa-whatsapp text-2xl"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 bg-gray-800 text-white text-center">
+    <p>&copy; 2025 Mamadou Bakary Coulibaly. Tous droits réservés.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Menu mobile toggle
+    document.getElementById("menu-btn").addEventListener("click", () => {
+      document.getElementById("menu").classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>
